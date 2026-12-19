@@ -1,4 +1,5 @@
 # **Aircraft Cabin Materials Planning & Inventory Control Tower**
+[![Live Demo](https://img.shields.io/badge/Streamlit-Live%20Demo-brightgreen)](https://aircraft-cabin-materials-planning-control-tower-tu42zs4t857pao.streamlit.app/)
 
 * End-to-end aviation MRO planning, forecasting, inventory optimization, rotable float health, supplier SLA scorecarding, hub-to-outstation pooling, and prioritized action-ranking platform.
 * Orchestrates 11 automated notebooks, Parquet data artifacts, YAML policy configs, unit tests, and a Streamlit control tower with All Flows, Inlet (Supply), and Outlet (Demand) controls.
