@@ -1,0 +1,54 @@
+locations:
+  - loc_id: "HUB-MAIN"
+    loc_name: "Main Cabin & IFE Base Store"
+    loc_type: "main_hub"
+    region: "Hub"
+    service_tier: "tier_1_primary"
+    expedite_multiplier: 1.0
+    transfer_lead_days: 1
+    capacity_units: 50000
+
+  - loc_id: "OUT-LHR"
+    loc_name: "London Heathrow Outstation"
+    loc_type: "outstation"
+    region: "Europe"
+    service_tier: "tier_2_high_volume"
+    expedite_multiplier: 1.35
+    transfer_lead_days: 2
+    capacity_units: 8000
+
+  - loc_id: "OUT-SIN"
+    loc_name: "Singapore Changi Outstation"
+    loc_type: "outstation"
+    region: "Asia-Pacific"
+    service_tier: "tier_2_high_volume"
+    expedite_multiplier: 1.30
+    transfer_lead_days: 2
+    capacity_units: 7500
+
+  - loc_id: "OUT-JFK"
+    loc_name: "New York JFK Outstation"
+    loc_type: "outstation"
+    region: "North America"
+    service_tier: "tier_2_high_volume"
+    expedite_multiplier: 1.40
+    transfer_lead_days: 2
+    capacity_units: 7000
+
+  - loc_id: "OUT-FRA"
+    loc_name: "Frankfurt Outstation"
+    loc_type: "outstation"
+    region: "Europe"
+    service_tier: "tier_3_regional"
+    expedite_multiplier: 1.25
+    transfer_lead_days: 2
+    capacity_units: 5000
+
+  - loc_id: "OUT-NBO"
+    loc_name: "Nairobi Outstation"
+    loc_type: "outstation"
+    region: "Africa"
+    service_tier: "tier_3_regional"
+    expedite_multiplier: 1.35
+    transfer_lead_days: 3
+    capacity_units: 4500

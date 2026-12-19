@@ -1,0 +1,43 @@
+simulation:
+  seed: 42
+  start_date: "2024-01-01"
+  num_weeks: 130
+  time_grain: "weekly"
+  currency: "USD"
+  reporting_lag_days_range: [0, 3]
+  anomaly_rates:
+    price_glitch: 0.015
+    usage_spike_retrofit: 0.08
+    outage_streak: 0.05
+    late_delivery: 0.18
+    overdue_repair: 0.14
+    cycle_count_variance: 0.12
+
+horizons:
+  forecast_weeks: [1, 4, 8, 13]
+  provisioning_window_months: 6
+  moq_review_cadence_weeks: 4
+  cycle_count_cadence_weeks: 4
+
+service_targets:
+  default_cycle_service_level: 0.95
+  part_class_service_level:
+    rotable: 0.98
+    bfe_ife: 0.97
+    expendable: 0.95
+    consumable: 0.93
+  aog_critical_days_of_cover: 3
+  high_shortage_risk_threshold: 0.25
+
+rotable_rules:
+  target_repair_tat_days: 21
+  overdue_grace_days: 3
+  min_serviceable_float_ratio: 0.65
+  pooling_eligible_classes:
+    - rotable
+    - bfe_ife
+
+action_engine_weights:
+  urgency_shortage_risk: 0.45
+  financial_impact_cost: 0.35
+  execution_feasibility: 0.20

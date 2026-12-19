@@ -1,0 +1,25 @@
+eoq_policy:
+  default_order_cost_usd: 120.0
+  annual_holding_cost_rate: 0.24
+  min_order_qty: 1
+  round_to_integer: true
+
+safety_stock_and_rop:
+  method: "demand_and_lead_time_variability"
+  z_score_cap: 3.09
+  min_safety_stock_units: 1
+  stockout_censoring_adjustment: true
+
+coverage_and_surplus:
+  months_of_coverage_days: 30.4375
+  high_moc_threshold_months: 9.0
+  slow_moving_max_amu: 1.5
+  non_moving_lookback_weeks: 26
+  surplus_min_value_usd: 500.0
+  buyback_eligible_moc_months: 12.0
+  buyback_recovery_rate: 0.55
+
+reconciliation:
+  acceptable_variance_pct: 0.02
+  acceptable_abs_variance_units: 1
+  critical_discrepancy_value_usd: 1000.0
